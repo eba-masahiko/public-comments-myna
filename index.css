@@ -1,0 +1,12 @@
+:root{
+  --bg:#ffffff;
+  --fg:#111111;
+  --accent:#0055ff;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --base-font-size:16px;
+}
+.bg-background{ background-color: var(--bg); }
+.text-foreground{ color: var(--fg); }
+.card { background-color: var(--card); padding: 1rem; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.vertical{ writing-mode: vertical-rl; text-orientation: upright; }
